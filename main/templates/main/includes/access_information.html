@@ -1,0 +1,48 @@
+{% load static %}
+
+<section id="access-information">
+    <!-- タイトル -->
+    <h2>施設情報</h2>
+    <!-- 施設情報 -->
+    <div class="access-information">
+        <!-- 画像 -->
+        <div class="picture-area">
+            <img src="{% static 'main/building.png' %}" 
+                alt="top-image" 
+                style="width: 100%; height: auto;">
+        </div>
+        <!-- 各情報 -->
+        <div class="information-area">
+            <div class="info-item">
+                <p class="info-title">施設名</p>
+                <p class="info-text">ハッピー若園</p>
+            </div>
+            <div class="info-item">
+                <p class="info-title">住所</p>
+                <p class="info-text">福岡県北九州市小倉南区若園１丁目６－１６</p>
+            </div>
+            <div class="info-item">
+                <p class="info-title">電話番号</p>
+                <p class="info-text">０９３－９６７－８６６６ ※24時間対応</p>
+            </div>
+            <div class="info-item">
+                <p class="info-title">営業時間</p>
+                <p class="info-text">７：００～１９：００</p>
+            </div>
+            <div class="info-item">
+                <p class="info-title">アクセス</p>
+                <p class="info-text">
+                    JR城野駅より徒歩１５分、車５分<br/>
+                    若園児童館前バス停より徒歩３分<br/>
+                    ゆめマート若園となり
+                </p>
+            </div>
+        </div>
+    </div>
+    <div class="google-map">
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3313.4936906176117!2d130.88572077568776!3d33.85116557323334!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3543c0c7e4813739%3A0xaea139fdfbd0ac38!2z44CSODAyLTA4MTYg56aP5bKh55yM5YyX5Lmd5bee5biC5bCP5YCJ5Y2X5Yy66Iul5ZyS77yR5LiB55uu77yW4oiS77yR77yW!5e0!3m2!1sja!2sjp!4v1766292037512!5m2!1sja!2sjp"
+            loading="lazy">
+        </iframe>
+    </div>
+</section>

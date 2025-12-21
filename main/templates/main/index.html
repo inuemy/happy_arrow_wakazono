@@ -1,11 +1,11 @@
-<!DOCTYPE html>
-<html lang="ja">
-<head>
-    <meta charset="UTF-8">
-    <title>トップページ</title>
-</head>
-<body>
-    <h1>これはHTMLのトップページです！</h1>
-    <p>Django のテンプレートが表示できたよ 🎉</p>
-</body>
-</html>
+{% extends "main/base.html" %}
+{% block title %}ハッピー若園{% endblock %}
+
+{% block content %}
+
+{% include "main/includes/picture.html" %}
+{% include "main/includes/facility_information.html" %}
+{% include "main/includes/gallery.html" %}
+{% include "main/includes/access_information.html" %}
+
+{% endblock %}

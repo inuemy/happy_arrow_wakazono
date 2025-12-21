@@ -1,0 +1,42 @@
+{% extends "main/base.html" %}
+{% load static %}
+
+{% block title %}ギャラリー{% endblock %}
+
+{% block content %}
+<section class="gallery-page">
+
+    <!-- 左：年月フィルター -->
+    <aside class="gallery-filter">
+        <details open>
+            <summary>2025年</summary>
+            <ul>
+                <li><a href="#">1月</a></li>
+                <li><a href="#">2月</a></li>
+                <li><a href="#">3月</a></li>
+            </ul>
+        </details>
+
+        <details>
+            <summary>2024年</summary>
+            <ul>
+                <li><a href="#">10月</a></li>
+                <li><a href="#">11月</a></li>
+            </ul>
+        </details>
+    </aside>
+
+    <!-- 右：ギャラリー一覧 -->
+    <div class="gallery-list">
+    {% for item in galleries %}
+        <article class="gallery-card">
+            <img src="{{ item.image.url }}" alt="">
+            <h4>{{ item.title }}</h4>
+            <p>{{ item.description }}</p>
+        </article>
+    {% empty %}
+        <p>まだ投稿がありません。</p>
+    {% endfor %}
+    </div>
+</section>
+{% endblock %}

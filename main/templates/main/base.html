@@ -1,0 +1,36 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>{% block title %}サイトタイトル{% endblock %}</title>
+    <!-- CSS 読み込み -->
+    <link rel="stylesheet" href="{% static 'main/style.css' %}">
+</head>
+<body>
+
+    <!-- ヘッダー -->
+    <header>
+        <h1>ハッピー若園</h1>
+        <nav>
+            <a href="/">トップ</a>
+            <a href="#facility-information">施設案内</a>
+            <a href="#gallery">ギャラリー</a>
+            <a href="#access-information">施設情報</a>
+        </nav>
+    </header>
+
+    <!-- メインコンテンツ -->
+    <main>
+        {% block content %}
+        {% endblock %}
+        <a href="/" class="back-to-top">↑</a>
+    </main>
+
+    <!-- フッター -->
+    <footer>
+        © 2025 Happy Arrow Wakazono
+    </footer>
+
+</body>
+</html>
